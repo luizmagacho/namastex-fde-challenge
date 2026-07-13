@@ -9,8 +9,14 @@ venv/
 # env / secrets (NUNCA commitar)
 .env
 .env.*
+!.env.example
 *.key
 *.pem
+
+# agent-service SQLite trace store (docs/SDD.md section 7) - local runtime
+# data, not source
+*.db
+*.db-journal
 
 # OS / editores
 .DS_Store

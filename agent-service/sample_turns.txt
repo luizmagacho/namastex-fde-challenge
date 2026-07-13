@@ -1,0 +1,5 @@
+# Roteiro de exemplo (docs/PLAN.md Phase 8) - caminho feliz: saudacao -> qualificacao -> cotacao
+# Reproduz docs/sample_run.md: uv run python cli/chat.py --script sample_turns.txt --markdown-out ../docs/sample_run.md
+Oi, queria fazer um seguro pro meu carro
+Tenho 35 anos, cep 01310-100
+e um Corolla 2020, quero o plano completo

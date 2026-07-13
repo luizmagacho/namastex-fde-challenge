@@ -10,3 +10,16 @@ services:
       QUOTE_SLOW_SECONDS: "8"
       # QUOTE_SEED: "42"   # descomente p/ falhas reproduziveis
     restart: unless-stopped
+
+  agent-api:
+    build: ./agent-service
+    ports:
+      - "8100:8100"
+    environment:
+      QUOTE_SERVICE_URL: "http://quote-api:8000"
+      LLM_PROVIDER: "${LLM_PROVIDER:-groq}"
+      LLM_API_KEY: "${LLM_API_KEY:-}"
+      LLM_MODEL: "${LLM_MODEL:-llama-3.3-70b-versatile}"
+    depends_on:
+      - quote-api
+    restart: unless-stopped
